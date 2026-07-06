@@ -1,0 +1,7 @@
+@import url('https://cdn.tailwindcss.com');
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  background-color: #f3f4f6;
+}
