@@ -1,16 +1,25 @@
-# React + Vite
+# Rachma Laundry Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplikasi web manajemen operasional laundry berbasis **full-stack** yang dirancang untuk mempermudah pengelolaan pesanan cuci, pelacakan status cucian, serta pemantauan transaksi harian secara terstruktur dan efisien.
 
-Currently, two official plugins are available:
+## Fitur Utama
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Dashboard Berbasis Peran:**
+  - **Pelanggan:** Melihat daftar layanan/paket laundry, membuat pesanan baru, serta memantau status cucian secara *real-time* (misalnya: Antrean/Diterima, Sedang Diproses/Dicuci/Disetrika, Siap Diambil, hingga Selesai).
+  - **Kasir:** Mencatat transaksi masuk, menghitung biaya berdasarkan berat/paket, memperbarui status progres cucian, serta mencetak/melihat ringkasan nota pesanan.
+  - **Admin:** Mengelola data layanan/harga, memantau rekapitulasi pesanan dan pemasukan, serta mengatur data pengguna dan operasional laundry.
+- **Manajemen Pesanan & Status:** Alur pembaruan status yang jelas agar pelanggan dan staf mengetahui posisi cucian setiap saat.
+- **Antarmuka Responsif:** Tampilan modern menggunakan Tailwind CSS sehingga nyaman diakses baik lewat laptop maupun layar HP.
 
-## React Compiler
+## Teknologi yang Digunakan
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React.js, Vite, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MySQL
 
-## Expanding the ESLint configuration
+## Cara Menjalankan Proyek Secara Lokal
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Clone Repository
+
+git clone <URL_REPOSITORY_RACHMA_LAUNDRY>
+cd <NAMA_FOLDER_PROYEK>
