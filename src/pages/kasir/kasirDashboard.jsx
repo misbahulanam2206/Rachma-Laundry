@@ -10,7 +10,7 @@ import {
 
 import LogoRachma from "../../assets/logo.jpg";
 import BannerLaundry from "../../assets/harga-laundry.jpg";
-import ServicesBackground from "../../assets/Information.jpeg";
+import ServicesBackground from "../../assets/information.jpg";
 import "./kasirDashboard.css";
 
 const ORDER_KEYS = [
